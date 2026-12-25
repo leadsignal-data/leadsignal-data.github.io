@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://leadsignal-data.github.io/sitemap.xml
